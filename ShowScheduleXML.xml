@@ -46,7 +46,7 @@
 								
 			<title>Grouped_Show2_TIME</title>					
 								
-			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 2:30 PM, 3:30 PM, 4:30 PM, 5:30 PM</description>					
+			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 2:30 PM, 3:30 PM, 4:30 PM, 5:30 PM, 6:30 PM</description>					
 								
 		</item>						
 								
@@ -70,7 +70,7 @@
 								
 			<title>Grouped_Show3_TIME</title>					
 								
-			<description>2:00 PM</description>					
+			<description>2:00 PM, 6:00 PM</description>					
 								
 		</item>						
 								
@@ -1350,13 +1350,93 @@
 								
 			<title>Combined_Show17_TITLE</title>					
 								
-			<description>PHOEBE BRIDGERS LOST WEEKEND PLANETARIUM EXPERIENCE</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
 		<item>						
 								
 			<title>Combined_Show17_TIME</title>					
+								
+			<description>6:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:00 PM_TITLE</title>					
+								
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show17_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show18_TITLE</title>					
+								
+			<description>AMERICA THE BEAUTIFUL 3D</description>					
+								
+		</item>						
+								
+		<item>						
+			<title>Combined_Show18_TIME</title>					
+								
+			<description>6:30 PM</description>					
+								
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:30 PM_TITLE</title>					
+								
+			<description>AMERICA THE BEAUTIFUL 3D</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:30 PM_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show18_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show19_TITLE</title>					
+								
+			<description>PHOEBE BRIDGERS LOST WEEKEND PLANETARIUM EXPERIENCE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show19_TIME</title>					
 								
 			<description>7:00 PM</description>					
 								
@@ -1380,89 +1460,9 @@
 								
 		<item>						
 								
-			<title>Combined_Show17_THEATER</title>					
-								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show18_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-			<title>Combined_Show18_TIME</title>					
-								
-			<description></description>					
-								
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show18_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show19_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show19_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
 			<title>Combined_Show19_THEATER</title>					
 								
-			<description></description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -2062,7 +2062,7 @@
 								
 			<title>IMAX_Show9_TITLE</title>					
 								
-			<description></description>					
+			<description>America the Beautiful 3D</description>					
 								
 		</item>						
 								
@@ -2070,15 +2070,15 @@
 								
 			<title>IMAX_Show9_TIME</title>					
 								
-			<description></description>					
+			<description>6:30 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX__TITLE</title>					
+			<title>IMAX_6:30 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>America the Beautiful 3D</description>					
 								
 		</item>						
 								
@@ -2758,13 +2758,37 @@
 								
 			<title>Dome_Show9_TITLE</title>					
 								
-			<description>Phoebe Bridgers Lost Weekend Planetarium Experience</description>					
+			<description>Laser Trans-Siberian Orchestra</description>					
 								
 		</item>						
 								
 		<item>						
 								
 			<title>Dome_Show9_TIME</title>					
+								
+			<description>6:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_6:00 PM_TITLE</title>					
+								
+			<description>Laser Trans-Siberian Orchestra</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show10_TITLE</title>					
+								
+			<description>Phoebe Bridgers Lost Weekend Planetarium Experience</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show10_TIME</title>					
 								
 			<description>7:00 PM</description>					
 								
@@ -2775,30 +2799,6 @@
 			<title>Dome_7:00 PM_TITLE</title>					
 								
 			<description>Phoebe Bridgers Lost Weekend Planetarium Experience</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show10_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show10_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
 								
 		</item>						
 								
