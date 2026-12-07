@@ -22,7 +22,7 @@
 								
 			<title>Grouped_Show1_TIME</title>					
 								
-			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 2:30 PM, 4:45 PM, 6:00 PM, 7:15 PM</description>					
+			<description>10:00 AM, 11:00 AM, 12:00 PM, 3:00 PM, 4:00 PM, 5:00 PM</description>					
 								
 		</item>						
 								
@@ -46,7 +46,7 @@
 								
 			<title>Grouped_Show2_TIME</title>					
 								
-			<description>10:30 AM, 11:30 AM, 12:30 PM, 1:30 PM, 2:30 PM, 3:30 PM, 4:30 PM, 5:30 PM, 6:30 PM</description>					
+			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 2:30 PM, 3:30 PM, 4:30 PM, 5:30 PM</description>					
 								
 		</item>						
 								
@@ -62,7 +62,7 @@
 								
 			<title>Grouped_Show3_TITLE</title>					
 								
-			<description> </description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
@@ -70,7 +70,7 @@
 								
 			<title>Grouped_Show3_TIME</title>					
 								
-			<description></description>					
+			<description>2:00 PM, 6:00 PM</description>					
 								
 		</item>						
 								
@@ -78,7 +78,7 @@
 								
 			<title>Grouped_Show3_THEATER</title>					
 								
-			<description> </description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -86,7 +86,7 @@
 								
 			<title>Grouped_Show4_TITLE</title>					
 								
-			<description> </description>					
+			<description>PHOEBE BRIDGERS LOST WEEKEND PLANETARIUM EXPERIENCE</description>					
 								
 		</item>						
 								
@@ -94,7 +94,7 @@
 								
 			<title>Grouped_Show4_TIME</title>					
 								
-			<description></description>					
+			<description>7:00 PM</description>					
 								
 		</item>						
 								
@@ -102,7 +102,7 @@
 								
 			<title>Grouped_Show4_THEATER</title>					
 								
-			<description> </description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -758,13 +758,13 @@
 								
 			<title>Combined_Show2_TIME</title>					
 								
-			<description>10:30 AM</description>					
+			<description>10:00 AM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_10:30 AM_TITLE</title>					
+			<title>Combined_10:00 AM_TITLE</title>					
 								
 			<description>A BEAUTIFUL PLANET 3D</description>					
 								
@@ -772,7 +772,7 @@
 								
 		<item>						
 								
-			<title>Combined_10:30 AM_THEATER</title>					
+			<title>Combined_10:00 AM_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -790,7 +790,7 @@
 								
 			<title>Combined_Show3_TITLE</title>					
 								
-			<description>EL NACIMIENTO DE NUESTRO PLANETA TIERRA</description>					
+			<description>SCHOOL SKYWATCH 6TH GRADE SOLAR SYSTEM, GRAVITY, AND INERTIA</description>					
 								
 		</item>						
 								
@@ -806,7 +806,7 @@
 								
 			<title>Combined_11:00 AM_TITLE</title>					
 								
-			<description>EL NACIMIENTO DE NUESTRO PLANETA TIERRA</description>					
+			<description>SCHOOL SKYWATCH 6TH GRADE SOLAR SYSTEM, GRAVITY, AND INERTIA</description>					
 								
 		</item>						
 								
@@ -830,7 +830,7 @@
 								
 			<title>Combined_Show4_TITLE</title>					
 								
-			<description>HORSE POWER 3D</description>					
+			<description>SCHOOL DEEP SEA 3D</description>					
 								
 		</item>						
 								
@@ -838,21 +838,21 @@
 								
 			<title>Combined_Show4_TIME</title>					
 								
-			<description>11:30 AM</description>					
+			<description>11:00 AM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_11:30 AM_TITLE</title>					
+			<title>Combined_11:00 AM_TITLE</title>					
 								
-			<description>HORSE POWER 3D</description>					
+			<description>SCHOOL DEEP SEA 3D</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_11:30 AM_THEATER</title>					
+			<title>Combined_11:00 AM_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -870,7 +870,7 @@
 								
 			<title>Combined_Show5_TITLE</title>					
 								
-			<description>SECRET LIVES OF STARS</description>					
+			<description>SCHOOL SKYWATCH 6TH GRADE SOLAR SYSTEM, GRAVITY, AND INERTIA</description>					
 								
 		</item>						
 								
@@ -886,7 +886,7 @@
 								
 			<title>Combined_12:00 PM_TITLE</title>					
 								
-			<description>SECRET LIVES OF STARS</description>					
+			<description>SCHOOL SKYWATCH 6TH GRADE SOLAR SYSTEM, GRAVITY, AND INERTIA</description>					
 								
 		</item>						
 								
@@ -910,7 +910,7 @@
 								
 			<title>Combined_Show6_TITLE</title>					
 								
-			<description>RUNNING WILD 3D</description>					
+			<description>SCHOOL DEEP SEA 3D</description>					
 								
 		</item>						
 								
@@ -918,21 +918,21 @@
 								
 			<title>Combined_Show6_TIME</title>					
 								
-			<description>12:30 PM</description>					
+			<description>12:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_12:30 PM_TITLE</title>					
+			<title>Combined_12:00 PM_TITLE</title>					
 								
-			<description>RUNNING WILD 3D</description>					
+			<description>SCHOOL DEEP SEA 3D</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_12:30 PM_THEATER</title>					
+			<title>Combined_12:00 PM_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -950,7 +950,7 @@
 								
 			<title>Combined_Show7_TITLE</title>					
 								
-			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+			<description>AMERICA THE BEAUTIFUL 3D</description>					
 								
 		</item>						
 								
@@ -966,7 +966,7 @@
 								
 			<title>Combined_1:00 PM_TITLE</title>					
 								
-			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+			<description>AMERICA THE BEAUTIFUL 3D</description>					
 								
 		</item>						
 								
@@ -974,7 +974,7 @@
 								
 			<title>Combined_1:00 PM_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -982,7 +982,7 @@
 								
 			<title>Combined_Show7_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -990,7 +990,7 @@
 								
 			<title>Combined_Show8_TITLE</title>					
 								
-			<description>AMERICA THE BEAUTIFUL 3D</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
@@ -998,23 +998,23 @@
 								
 			<title>Combined_Show8_TIME</title>					
 								
-			<description>1:30 PM</description>					
+			<description>2:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_1:30 PM_TITLE</title>					
+			<title>Combined_2:00 PM_TITLE</title>					
 								
-			<description>AMERICA THE BEAUTIFUL 3D</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_1:30 PM_THEATER</title>					
+			<title>Combined_2:00 PM_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1022,7 +1022,7 @@
 								
 			<title>Combined_Show8_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1030,7 +1030,7 @@
 								
 			<title>Combined_Show9_TITLE</title>					
 								
-			<description>HOLD - SMITH BIRTHDAY</description>					
+			<description>HORSE POWER 3D</description>					
 								
 		</item>						
 								
@@ -1046,7 +1046,7 @@
 								
 			<title>Combined_2:30 PM_TITLE</title>					
 								
-			<description>HOLD - SMITH BIRTHDAY</description>					
+			<description>HORSE POWER 3D</description>					
 								
 		</item>						
 								
@@ -1054,7 +1054,7 @@
 								
 			<title>Combined_2:30 PM_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -1062,7 +1062,7 @@
 								
 			<title>Combined_Show9_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -1070,7 +1070,7 @@
 								
 			<title>Combined_Show10_TITLE</title>					
 								
-			<description>HORSE POWER 3D</description>					
+			<description>DARK UNIVERSE</description>					
 								
 		</item>						
 								
@@ -1078,23 +1078,23 @@
 								
 			<title>Combined_Show10_TIME</title>					
 								
-			<description>2:30 PM</description>					
+			<description>3:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_2:30 PM_TITLE</title>					
+			<title>Combined_3:00 PM_TITLE</title>					
 								
-			<description>HORSE POWER 3D</description>					
+			<description>DARK UNIVERSE</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_2:30 PM_THEATER</title>					
+			<title>Combined_3:00 PM_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1102,7 +1102,7 @@
 								
 			<title>Combined_Show10_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1150,13 +1150,53 @@
 								
 			<title>Combined_Show12_TITLE</title>					
 								
-			<description>LOST WOLVES OF YELLOWSTONE (2D)</description>					
+			<description>BLACK HOLES</description>					
 								
 		</item>						
 								
 		<item>						
 								
 			<title>Combined_Show12_TIME</title>					
+								
+			<description>4:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_4:00 PM_TITLE</title>					
+								
+			<description>BLACK HOLES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_4:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show12_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show13_TITLE</title>					
+								
+			<description>LOST WOLVES OF YELLOWSTONE (2D)</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show13_TIME</title>					
 								
 			<description>4:30 PM</description>					
 								
@@ -1180,7 +1220,7 @@
 								
 		<item>						
 								
-			<title>Combined_Show12_THEATER</title>					
+			<title>Combined_Show13_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -1188,47 +1228,47 @@
 								
 		<item>						
 								
-			<title>Combined_Show13_TITLE</title>					
-								
-			<description>PRIVATE EVENT - DSM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show13_TIME</title>					
-								
-			<description>4:45 PM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_4:45 PM_TITLE</title>					
-								
-			<description>PRIVATE EVENT - DSM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_4:45 PM_THEATER</title>					
-								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show13_THEATER</title>					
-								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
 			<title>Combined_Show14_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show14_TIME</title>					
+								
+			<description>5:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_5:00 PM_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_5:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show14_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show15_TITLE</title>					
 								
 			<description>STORMBOUND (2D)</description>					
 								
@@ -1236,7 +1276,7 @@
 								
 		<item>						
 								
-			<title>Combined_Show14_TIME</title>					
+			<title>Combined_Show15_TIME</title>					
 								
 			<description>5:30 PM</description>					
 								
@@ -1260,7 +1300,7 @@
 								
 		<item>						
 								
-			<title>Combined_Show14_THEATER</title>					
+			<title>Combined_Show15_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -1268,15 +1308,15 @@
 								
 		<item>						
 								
-			<title>Combined_Show15_TITLE</title>					
+			<title>Combined_Show16_TITLE</title>					
 								
-			<description>PRIVATE EVENT - DSM</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_Show15_TIME</title>					
+			<title>Combined_Show16_TIME</title>					
 								
 			<description>6:00 PM</description>					
 								
@@ -1286,7 +1326,7 @@
 								
 			<title>Combined_6:00 PM_TITLE</title>					
 								
-			<description>PRIVATE EVENT - DSM</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
@@ -1300,7 +1340,7 @@
 								
 		<item>						
 								
-			<title>Combined_Show15_THEATER</title>					
+			<title>Combined_Show16_THEATER</title>					
 								
 			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
@@ -1308,49 +1348,9 @@
 								
 		<item>						
 								
-			<title>Combined_Show16_TITLE</title>					
-								
-			<description>AMERICA THE BEAUTIFUL 3D</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_TIME</title>					
-								
-			<description>6:30 PM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_6:30 PM_TITLE</title>					
-								
-			<description>AMERICA THE BEAUTIFUL 3D</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_6:30 PM_THEATER</title>					
-								
-			<description>HANSEN DOME THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_THEATER</title>					
-								
-			<description>HANSEN DOME THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
 			<title>Combined_Show17_TITLE</title>					
 								
-			<description>PRIVATE EVENT - DSM</description>					
+			<description>PHOEBE BRIDGERS LOST WEEKEND PLANETARIUM EXPERIENCE</description>					
 								
 		</item>						
 								
@@ -1358,21 +1358,21 @@
 								
 			<title>Combined_Show17_TIME</title>					
 								
-			<description>7:15 PM</description>					
+			<description>7:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_7:15 PM_TITLE</title>					
+			<title>Combined_7:00 PM_TITLE</title>					
 								
-			<description>PRIVATE EVENT - DSM</description>					
+			<description>PHOEBE BRIDGERS LOST WEEKEND PLANETARIUM EXPERIENCE</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_7:15 PM_THEATER</title>					
+			<title>Combined_7:00 PM_THEATER</title>					
 								
 			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
@@ -1878,13 +1878,13 @@
 								
 			<title>IMAX_Show1_TIME</title>					
 								
-			<description>10:30 AM</description>					
+			<description>10:00 AM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_10:30 AM_TITLE</title>					
+			<title>IMAX_10:00 AM_TITLE</title>					
 								
 			<description>A Beautiful Planet 3D</description>					
 								
@@ -1894,7 +1894,7 @@
 								
 			<title>IMAX_Show2_TITLE</title>					
 								
-			<description>Horse Power 3D</description>					
+			<description>SCHOOL Deep Sea 3D</description>					
 								
 		</item>						
 								
@@ -1902,15 +1902,15 @@
 								
 			<title>IMAX_Show2_TIME</title>					
 								
-			<description>11:30 AM</description>					
+			<description>11:00 AM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_11:30 AM_TITLE</title>					
+			<title>IMAX_11:00 AM_TITLE</title>					
 								
-			<description>Horse Power 3D</description>					
+			<description>SCHOOL Deep Sea 3D</description>					
 								
 		</item>						
 								
@@ -1918,7 +1918,7 @@
 								
 			<title>IMAX_Show3_TITLE</title>					
 								
-			<description>Running Wild 3D</description>					
+			<description>SCHOOL Deep Sea 3D</description>					
 								
 		</item>						
 								
@@ -1926,15 +1926,15 @@
 								
 			<title>IMAX_Show3_TIME</title>					
 								
-			<description>12:30 PM</description>					
+			<description>12:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_12:30 PM_TITLE</title>					
+			<title>IMAX_12:00 PM_TITLE</title>					
 								
-			<description>Running Wild 3D</description>					
+			<description>SCHOOL Deep Sea 3D</description>					
 								
 		</item>						
 								
@@ -1950,13 +1950,13 @@
 								
 			<title>IMAX_Show4_TIME</title>					
 								
-			<description>1:30 PM</description>					
+			<description>1:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_1:30 PM_TITLE</title>					
+			<title>IMAX_1:00 PM_TITLE</title>					
 								
 			<description>America the Beautiful 3D</description>					
 								
@@ -2062,7 +2062,7 @@
 								
 			<title>IMAX_Show9_TITLE</title>					
 								
-			<description>America the Beautiful 3D</description>					
+			<description></description>					
 								
 		</item>						
 								
@@ -2070,15 +2070,15 @@
 								
 			<title>IMAX_Show9_TIME</title>					
 								
-			<description>6:30 PM</description>					
+			<description></description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_6:30 PM_TITLE</title>					
+			<title>IMAX__TITLE</title>					
 								
-			<description>America the Beautiful 3D</description>					
+			<description></description>					
 								
 		</item>						
 								
@@ -2590,7 +2590,7 @@
 								
 			<title>Dome_Show2_TITLE</title>					
 								
-			<description>El Nacimiento de Nuestro Planeta Tierra</description>					
+			<description>SCHOOL Skywatch 6th Grade Solar System, Gravity, and Inertia</description>					
 								
 		</item>						
 								
@@ -2606,7 +2606,7 @@
 								
 			<title>Dome_11:00 AM_TITLE</title>					
 								
-			<description>El Nacimiento de Nuestro Planeta Tierra</description>					
+			<description>SCHOOL Skywatch 6th Grade Solar System, Gravity, and Inertia</description>					
 								
 		</item>						
 								
@@ -2614,7 +2614,7 @@
 								
 			<title>Dome_Show3_TITLE</title>					
 								
-			<description>Secret Lives of Stars</description>					
+			<description>SCHOOL Skywatch 6th Grade Solar System, Gravity, and Inertia</description>					
 								
 		</item>						
 								
@@ -2630,7 +2630,7 @@
 								
 			<title>Dome_12:00 PM_TITLE</title>					
 								
-			<description>Secret Lives of Stars</description>					
+			<description>SCHOOL Skywatch 6th Grade Solar System, Gravity, and Inertia</description>					
 								
 		</item>						
 								
@@ -2638,7 +2638,7 @@
 								
 			<title>Dome_Show4_TITLE</title>					
 								
-			<description>Encounters in the Milky Way</description>					
+			<description>Laser Trans-Siberian Orchestra</description>					
 								
 		</item>						
 								
@@ -2646,15 +2646,15 @@
 								
 			<title>Dome_Show4_TIME</title>					
 								
-			<description>1:00 PM</description>					
+			<description>2:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome_1:00 PM_TITLE</title>					
+			<title>Dome_2:00 PM_TITLE</title>					
 								
-			<description>Encounters in the Milky Way</description>					
+			<description>Laser Trans-Siberian Orchestra</description>					
 								
 		</item>						
 								
@@ -2662,7 +2662,7 @@
 								
 			<title>Dome_Show5_TITLE</title>					
 								
-			<description>HOLD - Smith Birthday</description>					
+			<description>Dark Universe</description>					
 								
 		</item>						
 								
@@ -2670,15 +2670,15 @@
 								
 			<title>Dome_Show5_TIME</title>					
 								
-			<description>2:30 PM</description>					
+			<description>3:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome_2:30 PM_TITLE</title>					
+			<title>Dome_3:00 PM_TITLE</title>					
 								
-			<description>HOLD - Smith Birthday</description>					
+			<description>Dark Universe</description>					
 								
 		</item>						
 								
@@ -2686,7 +2686,7 @@
 								
 			<title>Dome_Show6_TITLE</title>					
 								
-			<description>Private Event - DSM</description>					
+			<description>Black Holes</description>					
 								
 		</item>						
 								
@@ -2694,15 +2694,15 @@
 								
 			<title>Dome_Show6_TIME</title>					
 								
-			<description>4:45 PM</description>					
+			<description>4:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome_4:45 PM_TITLE</title>					
+			<title>Dome_4:00 PM_TITLE</title>					
 								
-			<description>Private Event - DSM</description>					
+			<description>Black Holes</description>					
 								
 		</item>						
 								
@@ -2710,13 +2710,37 @@
 								
 			<title>Dome_Show7_TITLE</title>					
 								
-			<description>Private Event - DSM</description>					
+			<description>Encounters in the Milky Way</description>					
 								
 		</item>						
 								
 		<item>						
 								
 			<title>Dome_Show7_TIME</title>					
+								
+			<description>5:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_5:00 PM_TITLE</title>					
+								
+			<description>Encounters in the Milky Way</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show8_TITLE</title>					
+								
+			<description>Laser Trans-Siberian Orchestra</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show8_TIME</title>					
 								
 			<description>6:00 PM</description>					
 								
@@ -2726,31 +2750,7 @@
 								
 			<title>Dome_6:00 PM_TITLE</title>					
 								
-			<description>Private Event - DSM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show8_TITLE</title>					
-								
-			<description>Private Event - DSM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show8_TIME</title>					
-								
-			<description>7:15 PM</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_7:15 PM_TITLE</title>					
-								
-			<description>Private Event - DSM</description>					
+			<description>Laser Trans-Siberian Orchestra</description>					
 								
 		</item>						
 								
@@ -2758,7 +2758,7 @@
 								
 			<title>Dome_Show9_TITLE</title>					
 								
-			<description></description>					
+			<description>Phoebe Bridgers Lost Weekend Planetarium Experience</description>					
 								
 		</item>						
 								
@@ -2766,15 +2766,15 @@
 								
 			<title>Dome_Show9_TIME</title>					
 								
-			<description></description>					
+			<description>7:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome__TITLE</title>					
+			<title>Dome_7:00 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>Phoebe Bridgers Lost Weekend Planetarium Experience</description>					
 								
 		</item>						
 								
