@@ -70,7 +70,7 @@
 								
 			<title>Grouped_Show3_TIME</title>					
 								
-			<description>2:00 PM, 6:00 PM, 7:15 PM, 8:15 PM, 9:30 PM, 10:45 PM</description>					
+			<description>2:00 PM, 6:00 PM, 7:00 PM, 8:15 PM, 9:30 PM, 10:45 PM</description>					
 								
 		</item>						
 								
@@ -1310,7 +1310,7 @@
 								
 			<title>Combined_Show16_TITLE</title>					
 								
-			<description>DUNE: PART THREE</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
@@ -1318,23 +1318,23 @@
 								
 			<title>Combined_Show16_TIME</title>					
 								
-			<description>7:15 PM</description>					
+			<description>7:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_7:15 PM_TITLE</title>					
+			<title>Combined_7:00 PM_TITLE</title>					
 								
-			<description>DUNE: PART THREE</description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_7:15 PM_THEATER</title>					
+			<title>Combined_7:00 PM_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1342,7 +1342,7 @@
 								
 			<title>Combined_Show16_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1350,7 +1350,7 @@
 								
 			<title>Combined_Show17_TITLE</title>					
 								
-			<description>LASER MAESTRO PRESENTS DECADES</description>					
+			<description>DUNE: PART THREE</description>					
 								
 		</item>						
 								
@@ -1366,7 +1366,7 @@
 								
 			<title>Combined_7:15 PM_TITLE</title>					
 								
-			<description>LASER MAESTRO PRESENTS DECADES</description>					
+			<description>DUNE: PART THREE</description>					
 								
 		</item>						
 								
@@ -1374,7 +1374,7 @@
 								
 			<title>Combined_7:15 PM_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -1382,7 +1382,7 @@
 								
 			<title>Combined_Show17_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -2782,7 +2782,7 @@
 								
 			<title>Dome_Show10_TITLE</title>					
 								
-			<description>Laser Maestro Presents DECADES</description>					
+			<description>Laser Trans-Siberian Orchestra</description>					
 								
 		</item>						
 								
@@ -2790,15 +2790,15 @@
 								
 			<title>Dome_Show10_TIME</title>					
 								
-			<description>7:15 PM</description>					
+			<description>7:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome_7:15 PM_TITLE</title>					
+			<title>Dome_7:00 PM_TITLE</title>					
 								
-			<description>Laser Maestro Presents DECADES</description>					
+			<description>Laser Trans-Siberian Orchestra</description>					
 								
 		</item>						
 								
