@@ -22,7 +22,7 @@
 								
 			<title>Grouped_Show1_TIME</title>					
 								
-			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 3:00 PM, 4:00 PM, 5:00 PM</description>					
+			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 3:00 PM, 4:00 PM, 5:00 PM, 7:00 PM, 8:15 PM</description>					
 								
 		</item>						
 								
@@ -46,7 +46,7 @@
 								
 			<title>Grouped_Show2_TIME</title>					
 								
-			<description>10:30 AM, 2:45 PM, 7:15 PM</description>					
+			<description>10:30 AM, 3:00 PM</description>					
 								
 		</item>						
 								
@@ -62,7 +62,7 @@
 								
 			<title>Grouped_Show3_TITLE</title>					
 								
-			<description>LOST WOLVES OF YELLOWSTONE (2D)</description>					
+			<description>SCHOOL SUPER POWER DOGS 3D</description>					
 								
 		</item>						
 								
@@ -70,7 +70,7 @@
 								
 			<title>Grouped_Show3_TIME</title>					
 								
-			<description>1:45 PM, 6:15 PM</description>					
+			<description>2:00 PM, 6:15 PM</description>					
 								
 		</item>						
 								
@@ -94,7 +94,7 @@
 								
 			<title>Grouped_Show4_TIME</title>					
 								
-			<description>2:00 PM, 6:00 PM, 7:00 PM</description>					
+			<description>2:00 PM, 6:00 PM</description>					
 								
 		</item>						
 								
@@ -910,7 +910,7 @@
 								
 			<title>Combined_Show6_TITLE</title>					
 								
-			<description>LOST WOLVES OF YELLOWSTONE (2D)</description>					
+			<description>SCHOOL SUPER POWER DOGS 3D</description>					
 								
 		</item>						
 								
@@ -918,21 +918,21 @@
 								
 			<title>Combined_Show6_TIME</title>					
 								
-			<description>1:45 PM</description>					
+			<description>2:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_1:45 PM_TITLE</title>					
+			<title>Combined_2:00 PM_TITLE</title>					
 								
-			<description>LOST WOLVES OF YELLOWSTONE (2D)</description>					
+			<description>SCHOOL SUPER POWER DOGS 3D</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_1:45 PM_THEATER</title>					
+			<title>Combined_2:00 PM_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -998,13 +998,13 @@
 								
 			<title>Combined_Show8_TIME</title>					
 								
-			<description>2:45 PM</description>					
+			<description>3:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_2:45 PM_TITLE</title>					
+			<title>Combined_3:00 PM_TITLE</title>					
 								
 			<description>DUNE: PART THREE</description>					
 								
@@ -1012,7 +1012,7 @@
 								
 		<item>						
 								
-			<title>Combined_2:45 PM_THEATER</title>					
+			<title>Combined_3:00 PM_THEATER</title>					
 								
 			<description>HANSEN DOME THEATER</description>					
 								
@@ -1230,7 +1230,7 @@
 								
 			<title>Combined_Show14_TITLE</title>					
 								
-			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+			<description>PRIVATE EVENT - DSM</description>					
 								
 		</item>						
 								
@@ -1246,7 +1246,7 @@
 								
 			<title>Combined_7:00 PM_TITLE</title>					
 								
-			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+			<description>PRIVATE EVENT - DSM</description>					
 								
 		</item>						
 								
@@ -1270,7 +1270,7 @@
 								
 			<title>Combined_Show15_TITLE</title>					
 								
-			<description>DUNE: PART THREE</description>					
+			<description>PRIVATE EVENT - DSM</description>					
 								
 		</item>						
 								
@@ -1278,23 +1278,23 @@
 								
 			<title>Combined_Show15_TIME</title>					
 								
-			<description>7:15 PM</description>					
+			<description>8:15 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_7:15 PM_TITLE</title>					
+			<title>Combined_8:15 PM_TITLE</title>					
 								
-			<description>DUNE: PART THREE</description>					
+			<description>PRIVATE EVENT - DSM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Combined_7:15 PM_THEATER</title>					
+			<title>Combined_8:15 PM_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1302,7 +1302,7 @@
 								
 			<title>Combined_Show15_THEATER</title>					
 								
-			<description>HANSEN DOME THEATER</description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1894,7 +1894,7 @@
 								
 			<title>IMAX_Show2_TITLE</title>					
 								
-			<description>Lost Wolves of Yellowstone (2D)</description>					
+			<description>SCHOOL Super power Dogs 3D</description>					
 								
 		</item>						
 								
@@ -1902,15 +1902,15 @@
 								
 			<title>IMAX_Show2_TIME</title>					
 								
-			<description>1:45 PM</description>					
+			<description>2:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_1:45 PM_TITLE</title>					
+			<title>IMAX_2:00 PM_TITLE</title>					
 								
-			<description>Lost Wolves of Yellowstone (2D)</description>					
+			<description>SCHOOL Super power Dogs 3D</description>					
 								
 		</item>						
 								
@@ -1926,13 +1926,13 @@
 								
 			<title>IMAX_Show3_TIME</title>					
 								
-			<description>2:45 PM</description>					
+			<description>3:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_2:45 PM_TITLE</title>					
+			<title>IMAX_3:00 PM_TITLE</title>					
 								
 			<description>DUNE: Part Three</description>					
 								
@@ -1966,7 +1966,7 @@
 								
 			<title>IMAX_Show5_TITLE</title>					
 								
-			<description>DUNE: Part Three</description>					
+			<description></description>					
 								
 		</item>						
 								
@@ -1974,15 +1974,15 @@
 								
 			<title>IMAX_Show5_TIME</title>					
 								
-			<description>7:15 PM</description>					
+			<description></description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX_7:15 PM_TITLE</title>					
+			<title>IMAX__TITLE</title>					
 								
-			<description>DUNE: Part Three</description>					
+			<description></description>					
 								
 		</item>						
 								
@@ -2782,7 +2782,7 @@
 								
 			<title>Dome_Show10_TITLE</title>					
 								
-			<description>Laser Trans-Siberian Orchestra</description>					
+			<description>Private Event - DSM</description>					
 								
 		</item>						
 								
@@ -2798,7 +2798,7 @@
 								
 			<title>Dome_7:00 PM_TITLE</title>					
 								
-			<description>Laser Trans-Siberian Orchestra</description>					
+			<description>Private Event - DSM</description>					
 								
 		</item>						
 								
@@ -2806,7 +2806,7 @@
 								
 			<title>Dome_Show11_TITLE</title>					
 								
-			<description></description>					
+			<description>Private Event - DSM</description>					
 								
 		</item>						
 								
@@ -2814,15 +2814,15 @@
 								
 			<title>Dome_Show11_TIME</title>					
 								
-			<description></description>					
+			<description>8:15 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome__TITLE</title>					
+			<title>Dome_8:15 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>Private Event - DSM</description>					
 								
 		</item>						
 								
