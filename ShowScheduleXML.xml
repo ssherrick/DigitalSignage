@@ -22,7 +22,7 @@
 								
 			<title>Grouped_Show1_TIME</title>					
 								
-			<description>10:00 AM</description>					
+			<description>10:00 AM, 11:00 AM, 12:00 PM, 1:00 PM, 3:00 PM, 4:00 PM, 5:00 PM</description>					
 								
 		</item>						
 								
@@ -46,7 +46,7 @@
 								
 			<title>Grouped_Show2_TIME</title>					
 								
-			<description>10:30 AM</description>					
+			<description>10:30 AM, 6:15 PM</description>					
 								
 		</item>						
 								
@@ -62,7 +62,7 @@
 								
 			<title>Grouped_Show3_TITLE</title>					
 								
-			<description>DARK SIDE OF THE MOON</description>					
+			<description>DUNE: PART THREE</description>					
 								
 		</item>						
 								
@@ -70,7 +70,7 @@
 								
 			<title>Grouped_Show3_TIME</title>					
 								
-			<description>10:45 PM</description>					
+			<description>11:30 AM, 2:45 PM, 7:15 PM</description>					
 								
 		</item>						
 								
@@ -78,7 +78,7 @@
 								
 			<title>Grouped_Show3_THEATER</title>					
 								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+			<description>HANSEN DOME THEATER</description>					
 								
 		</item>						
 								
@@ -86,7 +86,7 @@
 								
 			<title>Grouped_Show4_TITLE</title>					
 								
-			<description> </description>					
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
 								
 		</item>						
 								
@@ -94,7 +94,7 @@
 								
 			<title>Grouped_Show4_TIME</title>					
 								
-			<description></description>					
+			<description>2:00 PM, 6:00 PM, 7:00 PM, 8:15 PM, 9:30 PM, 10:45 PM</description>					
 								
 		</item>						
 								
@@ -102,7 +102,7 @@
 								
 			<title>Grouped_Show4_THEATER</title>					
 								
-			<description> </description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -790,7 +790,7 @@
 								
 			<title>Combined_Show3_TITLE</title>					
 								
-			<description>DARK SIDE OF THE MOON</description>					
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
 								
 		</item>						
 								
@@ -798,7 +798,607 @@
 								
 			<title>Combined_Show3_TIME</title>					
 								
+			<description>11:00 AM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_11:00 AM_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_11:00 AM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show3_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show4_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show4_TIME</title>					
+								
+			<description>11:30 AM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_11:30 AM_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_11:30 AM_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show4_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show5_TITLE</title>					
+								
+			<description>SECRET LIVES OF STARS</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show5_TIME</title>					
+								
+			<description>12:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_12:00 PM_TITLE</title>					
+								
+			<description>SECRET LIVES OF STARS</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_12:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show5_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show6_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show6_TIME</title>					
+								
+			<description>1:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_1:00 PM_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_1:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show6_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show7_TITLE</title>					
+								
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show7_TIME</title>					
+								
+			<description>2:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_2:00 PM_TITLE</title>					
+								
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_2:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show7_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show8_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show8_TIME</title>					
+								
+			<description>2:45 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_2:45 PM_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_2:45 PM_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show8_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show9_TITLE</title>					
+								
+			<description>DARK UNIVERSE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show9_TIME</title>					
+								
+			<description>3:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_3:00 PM_TITLE</title>					
+								
+			<description>DARK UNIVERSE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_3:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show9_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show10_TITLE</title>					
+								
+			<description>BLACK HOLES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show10_TIME</title>					
+								
+			<description>4:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_4:00 PM_TITLE</title>					
+								
+			<description>BLACK HOLES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_4:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show10_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show11_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show11_TIME</title>					
+								
+			<description>5:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_5:00 PM_TITLE</title>					
+								
+			<description>ENCOUNTERS IN THE MILKY WAY</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_5:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show11_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show12_TITLE</title>					
+								
+			<description>LASER K-POP DEMON HUNTERS</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show12_TIME</title>					
+								
+			<description>6:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:00 PM_TITLE</title>					
+								
+			<description>LASER K-POP DEMON HUNTERS</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show12_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show13_TITLE</title>					
+								
+			<description>RUNNING WILD 3D</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show13_TIME</title>					
+								
+			<description>6:15 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:15 PM_TITLE</title>					
+								
+			<description>RUNNING WILD 3D</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_6:15 PM_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show13_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show14_TITLE</title>					
+								
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show14_TIME</title>					
+								
+			<description>7:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_7:00 PM_TITLE</title>					
+								
+			<description>LASER TRANS-SIBERIAN ORCHESTRA</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_7:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show14_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show15_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show15_TIME</title>					
+								
+			<description>7:15 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_7:15 PM_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_7:15 PM_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show15_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show16_TITLE</title>					
+								
+			<description>LASER MAESTRO PRESENTS DECADES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show16_TIME</title>					
+								
+			<description>8:15 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_8:15 PM_TITLE</title>					
+								
+			<description>LASER MAESTRO PRESENTS DECADES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_8:15 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show16_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show17_TITLE</title>					
+								
+			<description>LASER MAESTROS METAL MAYHEM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show17_TIME</title>					
+								
+			<description>9:30 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_9:30 PM_TITLE</title>					
+								
+			<description>LASER MAESTROS METAL MAYHEM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_9:30 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show17_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show18_TITLE</title>					
+								
+			<description>DARK SIDE OF THE MOON</description>					
+								
+		</item>						
+								
+		<item>						
+			<title>Combined_Show18_TIME</title>					
+								
 			<description>10:45 PM</description>					
+								
 								
 		</item>						
 								
@@ -820,609 +1420,9 @@
 								
 		<item>						
 								
-			<title>Combined_Show3_THEATER</title>					
-								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show4_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show4_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show4_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show5_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show5_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show5_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show6_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show6_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show6_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show7_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show7_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show7_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show8_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show8_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show8_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show9_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show9_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show9_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show10_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show10_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show10_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show11_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show11_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show11_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show12_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show12_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show12_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show13_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show13_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show13_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show14_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show14_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show14_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show15_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show15_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show15_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show17_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show17_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show17_THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show18_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-			<title>Combined_Show18_TIME</title>					
-								
-			<description></description>					
-								
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
 			<title>Combined_Show18_THEATER</title>					
 								
-			<description></description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1894,7 +1894,7 @@
 								
 			<title>IMAX_Show2_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -1902,15 +1902,15 @@
 								
 			<title>IMAX_Show2_TIME</title>					
 								
-			<description></description>					
+			<description>11:30 AM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX__TITLE</title>					
+			<title>IMAX_11:30 AM_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -1918,7 +1918,7 @@
 								
 			<title>IMAX_Show3_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -1926,15 +1926,15 @@
 								
 			<title>IMAX_Show3_TIME</title>					
 								
-			<description></description>					
+			<description>2:45 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX__TITLE</title>					
+			<title>IMAX_2:45 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -1942,7 +1942,7 @@
 								
 			<title>IMAX_Show4_TITLE</title>					
 								
-			<description></description>					
+			<description>Running Wild 3D</description>					
 								
 		</item>						
 								
@@ -1950,15 +1950,15 @@
 								
 			<title>IMAX_Show4_TIME</title>					
 								
-			<description></description>					
+			<description>6:15 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX__TITLE</title>					
+			<title>IMAX_6:15 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>Running Wild 3D</description>					
 								
 		</item>						
 								
@@ -1966,7 +1966,7 @@
 								
 			<title>IMAX_Show5_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -1974,15 +1974,15 @@
 								
 			<title>IMAX_Show5_TIME</title>					
 								
-			<description></description>					
+			<description>7:15 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX__TITLE</title>					
+			<title>IMAX_7:15 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -2590,13 +2590,277 @@
 								
 			<title>Dome_Show2_TITLE</title>					
 								
-			<description>Dark Side of the Moon</description>					
+			<description>Encounters in the Milky Way</description>					
 								
 		</item>						
 								
 		<item>						
 								
 			<title>Dome_Show2_TIME</title>					
+								
+			<description>11:00 AM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_11:00 AM_TITLE</title>					
+								
+			<description>Encounters in the Milky Way</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show3_TITLE</title>					
+								
+			<description>Secret Lives of Stars</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show3_TIME</title>					
+								
+			<description>12:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_12:00 PM_TITLE</title>					
+								
+			<description>Secret Lives of Stars</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show4_TITLE</title>					
+								
+			<description>Encounters in the Milky Way</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show4_TIME</title>					
+								
+			<description>1:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_1:00 PM_TITLE</title>					
+								
+			<description>Encounters in the Milky Way</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show5_TITLE</title>					
+								
+			<description>Laser Trans-Siberian Orchestra</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show5_TIME</title>					
+								
+			<description>2:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_2:00 PM_TITLE</title>					
+								
+			<description>Laser Trans-Siberian Orchestra</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show6_TITLE</title>					
+								
+			<description>Dark Universe</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show6_TIME</title>					
+								
+			<description>3:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_3:00 PM_TITLE</title>					
+								
+			<description>Dark Universe</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show7_TITLE</title>					
+								
+			<description>Black Holes</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show7_TIME</title>					
+								
+			<description>4:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_4:00 PM_TITLE</title>					
+								
+			<description>Black Holes</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show8_TITLE</title>					
+								
+			<description>Encounters in the Milky Way</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show8_TIME</title>					
+								
+			<description>5:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_5:00 PM_TITLE</title>					
+								
+			<description>Encounters in the Milky Way</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show9_TITLE</title>					
+								
+			<description>Laser K-Pop Demon Hunters</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show9_TIME</title>					
+								
+			<description>6:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_6:00 PM_TITLE</title>					
+								
+			<description>Laser K-Pop Demon Hunters</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show10_TITLE</title>					
+								
+			<description>Laser Trans-Siberian Orchestra</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show10_TIME</title>					
+								
+			<description>7:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_7:00 PM_TITLE</title>					
+								
+			<description>Laser Trans-Siberian Orchestra</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show11_TITLE</title>					
+								
+			<description>Laser Maestro Presents DECADES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show11_TIME</title>					
+								
+			<description>8:15 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_8:15 PM_TITLE</title>					
+								
+			<description>Laser Maestro Presents DECADES</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show12_TITLE</title>					
+								
+			<description>Laser Maestros Metal Mayhem</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show12_TIME</title>					
+								
+			<description>9:30 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_9:30 PM_TITLE</title>					
+								
+			<description>Laser Maestros Metal Mayhem</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show13_TITLE</title>					
+								
+			<description>Dark Side of the Moon</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Dome_Show13_TIME</title>					
 								
 			<description>10:45 PM</description>					
 								
@@ -2607,270 +2871,6 @@
 			<title>Dome_10:45 PM_TITLE</title>					
 								
 			<description>Dark Side of the Moon</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show3_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show3_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show4_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show4_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show5_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show5_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show6_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show6_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show7_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show7_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show8_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show8_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show9_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show9_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show10_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show10_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show11_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show11_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show12_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show12_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show13_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome_Show13_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Dome__TITLE</title>					
-								
-			<description></description>					
 								
 		</item>						
 								
