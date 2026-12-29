@@ -46,7 +46,7 @@
 								
 			<title>Grouped_Show2_TIME</title>					
 								
-			<description>10:30 AM, 2:45 PM</description>					
+			<description>10:30 AM, 2:45 PM, 7:15 PM</description>					
 								
 		</item>						
 								
@@ -1270,13 +1270,53 @@
 								
 			<title>Combined_Show15_TITLE</title>					
 								
-			<description>PRIVATE EVENT - DSM</description>					
+			<description>DUNE: PART THREE</description>					
 								
 		</item>						
 								
 		<item>						
 								
 			<title>Combined_Show15_TIME</title>					
+								
+			<description>7:15 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_7:15 PM_TITLE</title>					
+								
+			<description>DUNE: PART THREE</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_7:15 PM_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show15_THEATER</title>					
+								
+			<description>HANSEN DOME THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show16_TITLE</title>					
+								
+			<description>PRIVATE EVENT - DSM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show16_TIME</title>					
 								
 			<description>8:15 PM</description>					
 								
@@ -1300,49 +1340,9 @@
 								
 		<item>						
 								
-			<title>Combined_Show15_THEATER</title>					
-								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show16_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
 			<title>Combined_Show16_THEATER</title>					
 								
-			<description></description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -1966,7 +1966,7 @@
 								
 			<title>IMAX_Show5_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
@@ -1974,15 +1974,15 @@
 								
 			<title>IMAX_Show5_TIME</title>					
 								
-			<description></description>					
+			<description>7:15 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>IMAX__TITLE</title>					
+			<title>IMAX_7:15 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>DUNE: Part Three</description>					
 								
 		</item>						
 								
