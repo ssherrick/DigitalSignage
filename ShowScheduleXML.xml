@@ -94,7 +94,7 @@
 								
 			<title>Grouped_Show4_TIME</title>					
 								
-			<description>2:00 PM, 6:00 PM, 7:00 PM, 9:00 PM</description>					
+			<description>2:00 PM, 6:00 PM, 7:00 PM, 8:00 PM, 9:00 PM</description>					
 								
 		</item>						
 								
@@ -1318,6 +1318,46 @@
 								
 			<title>Combined_Show16_TIME</title>					
 								
+			<description>8:00 PM</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_8:00 PM_TITLE</title>					
+								
+			<description>LASER MAESTROS COSMIC COUNTDOWN</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_8:00 PM_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show16_THEATER</title>					
+								
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show17_TITLE</title>					
+								
+			<description>LASER MAESTROS COSMIC COUNTDOWN</description>					
+								
+		</item>						
+								
+		<item>						
+								
+			<title>Combined_Show17_TIME</title>					
+								
 			<description>9:00 PM</description>					
 								
 		</item>						
@@ -1340,49 +1380,9 @@
 								
 		<item>						
 								
-			<title>Combined_Show16_THEATER</title>					
-								
-			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show17_TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined_Show17_TIME</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__TITLE</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
-			<title>Combined__THEATER</title>					
-								
-			<description></description>					
-								
-		</item>						
-								
-		<item>						
-								
 			<title>Combined_Show17_THEATER</title>					
 								
-			<description></description>					
+			<description>NORTHROP GRUMMAN IMAX THEATER</description>					
 								
 		</item>						
 								
@@ -2814,13 +2814,13 @@
 								
 			<title>Dome_Show11_TIME</title>					
 								
-			<description>9:00 PM</description>					
+			<description>8:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome_9:00 PM_TITLE</title>					
+			<title>Dome_8:00 PM_TITLE</title>					
 								
 			<description>Laser Maestros Cosmic Countdown</description>					
 								
@@ -2830,7 +2830,7 @@
 								
 			<title>Dome_Show12_TITLE</title>					
 								
-			<description></description>					
+			<description>Laser Maestros Cosmic Countdown</description>					
 								
 		</item>						
 								
@@ -2838,15 +2838,15 @@
 								
 			<title>Dome_Show12_TIME</title>					
 								
-			<description></description>					
+			<description>9:00 PM</description>					
 								
 		</item>						
 								
 		<item>						
 								
-			<title>Dome__TITLE</title>					
+			<title>Dome_9:00 PM_TITLE</title>					
 								
-			<description></description>					
+			<description>Laser Maestros Cosmic Countdown</description>					
 								
 		</item>						
 								
